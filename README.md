@@ -2,7 +2,7 @@
 
 Code and aggregate data for the paper by Andrew Reid Bell (Cornell University).
 
-Archived versions on Zenodo: v1.0 https://doi.org/10.5281/zenodo.25021206 (v1.1, used in the submitted paper: DOI to follow)
+Archived version used in the submitted paper (v1.1): https://doi.org/10.5281/zenodo.25023342 (earlier v1.0: https://doi.org/10.5281/zenodo.25021206)
 
 A minimal agent-based model in which researchers copy the practices of better-rated colleagues. Review load stays bounded only if an extra weak paper earns its author less than the time it costs. The model compares twelve evaluation frameworks in use, and every reform raised in a sample of public Bluesky discussion, as settings of one grammar of levers held by evaluators, outlets, reviewers and researchers.
 
