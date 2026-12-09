@@ -102,7 +102,7 @@ class Core:
     learn: float = 0.2              # share of researchers comparing with a peer each year
     copy_noise: float = 0.05
     knowledge_exponent: float = 1.5
-    overload_noise: float = 0.0     # rise in judging noise per unit of load above capacity (rushed reviews)
+    overload_noise: float = 1.0     # rise in judging noise per unit of load above capacity (rushed reviews)
     max_papers: float = 20          # most papers a researcher may submit a year (a submission cap)
     reciprocity: bool = False       # each researcher reviews for their own papers, not an equal share
     value_of_time: float = 1.0      # mean lambda: a whole free year, in units of the full range of career standing
@@ -379,6 +379,7 @@ if __name__ == "__main__":
     f = frameworks()
     f.to_csv(out / "core_frameworks.csv")
     print(f.round(2).to_string())
+    frameworks(Core(years=300, standards="relative")).to_csv(out / "core_frameworks_relative.csv")
     for standards in ("fixed", "relative"):
         m = frameworks_map(Core(years=300, standards=standards)).assign(standards=standards)
         m.to_csv(out / f"core_map_{standards}.csv", index=False)
