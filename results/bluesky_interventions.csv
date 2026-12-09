@@ -1,0 +1,16 @@
+intervention,authors_raw,precision,authors,checked
+submission_fees,985,0.04,39,True
+publisher_reform,526,0.8,421,True
+open_review,482,0.8,386,True
+pay_reviewers,460,0.72,331,True
+submission_caps,379,0.72,273,True
+publish_review_curate,378,0.32,121,True
+evaluate_best_work,238,0.72,171,True
+ai_review_assist,166,0.12,20,True
+faster_deadlines,100,0.0,0,True
+review_credit,67,,67,False
+portable_review,57,,57,False
+expand_reviewer_pool,46,,46,False
+reciprocity_rule,23,,23,False
+desk_rejection,15,,15,False
+funding_lottery,15,,15,False

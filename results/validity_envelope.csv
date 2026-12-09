@@ -1,0 +1,10 @@
+check,one_at_a_time,random_draws,runs_oat,draws
+Output per researcher rises under counting (Hanson et al. 2024),1.0,0.9666666666666667,760,300
+Review load rises under counting (Kovanis et al. 2016b),1.0,0.9666666666666667,760,300
+Counting raises output while lowering quality per paper (Butler 2003),1.0,0.9666666666666667,760,300
+Counting ends over capacity,0.9986842105263158,0.86,760,300
+"Counting still rising, or at the ceiling on papers a year",0.9828947368421053,0.75,760,300
+Top-X stops growth in papers per researcher after adoption,0.9447368421052632,0.7866666666666666,760,300
+Top-X no longer rising,1.0,0.97,760,300
+Top-X below capacity,0.925,0.7866666666666666,760,300
+Top-X lower load than counting,1.0,1.0,760,300

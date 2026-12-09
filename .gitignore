@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+# Bluesky study: post text, identifiers and the hashing salt stay private
+social/data/raw/
+social/data/coded/
+social/data/salt.txt

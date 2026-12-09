@@ -1,0 +1,277 @@
+framework,k,score,relative
+Pure count,1.0,1.0,0.08333333333333333
+Pure count,1.5,1.489,0.12408333333333334
+Pure count,2.0,2.0,0.16666666666666666
+Pure count,2.5,2.5115,0.20929166666666665
+Pure count,3.0,3.0,0.25
+Pure count,3.5,3.5035,0.2919583333333333
+Pure count,4.0,4.0,0.3333333333333333
+Pure count,4.5,4.49575,0.37464583333333334
+Pure count,5.0,5.0,0.4166666666666667
+Pure count,5.5,5.49925,0.45827083333333335
+Pure count,6.0,6.0,0.5
+Pure count,6.5,6.49875,0.5415625000000001
+Pure count,7.0,7.0,0.5833333333333334
+Pure count,7.5,7.506,0.6255000000000001
+Pure count,8.0,8.0,0.6666666666666666
+Pure count,8.5,8.4965,0.7080416666666666
+Pure count,9.0,9.0,0.75
+Pure count,9.5,9.50175,0.7918124999999999
+Pure count,10.0,10.0,0.8333333333333334
+Pure count,10.5,10.5065,0.8755416666666668
+Pure count,11.0,11.0,0.9166666666666666
+Pure count,11.5,11.49875,0.9582291666666666
+Pure count,12.0,12.0,1.0
+"Count, approved outlets only",1.0,0.96975,0.4029711198836485
+"Count, approved outlets only",1.5,1.3625,0.5661749428630792
+"Count, approved outlets only",2.0,1.75675,0.7300020777062124
+"Count, approved outlets only",2.5,1.98275,0.8239143985040516
+"Count, approved outlets only",3.0,2.2055,0.9164762102638686
+"Count, approved outlets only",3.5,2.31875,0.9635362559734054
+"Count, approved outlets only",4.0,2.3675,0.9837938915437359
+"Count, approved outlets only",4.5,2.4065,1.0
+"Count, approved outlets only",5.0,2.339,0.9719509661333888
+"Count, approved outlets only",5.5,2.2645,0.9409931435694993
+"Count, approved outlets only",6.0,2.1845,0.9077498441720341
+"Count, approved outlets only",6.5,2.04725,0.8507168086432579
+"Count, approved outlets only",7.0,1.92725,0.8008518595470601
+"Count, approved outlets only",7.5,1.7785,0.7390400997298983
+"Count, approved outlets only",8.0,1.6435,0.6829420319966757
+"Count, approved outlets only",8.5,1.51075,0.6277789320590069
+"Count, approved outlets only",9.0,1.367,0.5680448784541866
+"Count, approved outlets only",9.5,1.183,0.49158528984001665
+"Count, approved outlets only",10.0,1.04325,0.43351340120506965
+"Count, approved outlets only",10.5,0.94075,0.3909204238520673
+"Count, approved outlets only",11.0,0.838,0.34822356118844794
+"Count, approved outlets only",11.5,0.7255,0.3014751714107626
+"Count, approved outlets only",12.0,0.6075,0.2524413047995014
+"Norwegian points (level 2 = 3, level 1 = 1)",1.0,1.919,0.6920926877648544
+"Norwegian points (level 2 = 3, level 1 = 1)",1.5,2.23575,0.8063294563159319
+"Norwegian points (level 2 = 3, level 1 = 1)",2.0,2.5295,0.912271210891714
+"Norwegian points (level 2 = 3, level 1 = 1)",2.5,2.6405,0.9523036696420522
+"Norwegian points (level 2 = 3, level 1 = 1)",3.0,2.72375,0.9823280137048057
+"Norwegian points (level 2 = 3, level 1 = 1)",3.5,2.75425,0.9933279235416104
+"Norwegian points (level 2 = 3, level 1 = 1)",4.0,2.77275,1.0
+"Norwegian points (level 2 = 3, level 1 = 1)",4.5,2.67175,0.9635740690650076
+"Norwegian points (level 2 = 3, level 1 = 1)",5.0,2.563,0.9243530790731225
+"Norwegian points (level 2 = 3, level 1 = 1)",5.5,2.4695,0.8906320439996395
+"Norwegian points (level 2 = 3, level 1 = 1)",6.0,2.30025,0.8295915607249121
+"Norwegian points (level 2 = 3, level 1 = 1)",6.5,2.188,0.7891082859976558
+"Norwegian points (level 2 = 3, level 1 = 1)",7.0,2.01425,0.726444865206023
+"Norwegian points (level 2 = 3, level 1 = 1)",7.5,1.85225,0.6680191145974214
+"Norwegian points (level 2 = 3, level 1 = 1)",8.0,1.67025,0.6023803083581283
+"Norwegian points (level 2 = 3, level 1 = 1)",8.5,1.523,0.5492741862771616
+"Norwegian points (level 2 = 3, level 1 = 1)",9.0,1.37275,0.4950861058515914
+"Norwegian points (level 2 = 3, level 1 = 1)",9.5,1.246,0.4493733657920837
+"Norwegian points (level 2 = 3, level 1 = 1)",10.0,1.107,0.3992426291587774
+"Norwegian points (level 2 = 3, level 1 = 1)",10.5,0.939,0.3386529618609683
+"Norwegian points (level 2 = 3, level 1 = 1)",11.0,0.8285,0.2988008295013976
+"Norwegian points (level 2 = 3, level 1 = 1)",11.5,0.7215,0.26021098187719777
+"Norwegian points (level 2 = 3, level 1 = 1)",12.0,0.6155,0.22198178703453253
+"ERA tiers (A* 4, A 3, B 2, C 1)",1.0,2.436,0.20148883374689827
+"ERA tiers (A* 4, A 3, B 2, C 1)",1.5,3.00625,0.24865591397849462
+"ERA tiers (A* 4, A 3, B 2, C 1)",2.0,3.6285,0.3001240694789082
+"ERA tiers (A* 4, A 3, B 2, C 1)",2.5,4.05275,0.33521505376344085
+"ERA tiers (A* 4, A 3, B 2, C 1)",3.0,4.42825,0.36627377998345745
+"ERA tiers (A* 4, A 3, B 2, C 1)",3.5,4.846,0.40082712985938795
+"ERA tiers (A* 4, A 3, B 2, C 1)",4.0,5.186,0.42894954507857735
+"ERA tiers (A* 4, A 3, B 2, C 1)",4.5,5.56,0.45988420181968565
+"ERA tiers (A* 4, A 3, B 2, C 1)",5.0,5.9705,0.49383788254756
+"ERA tiers (A* 4, A 3, B 2, C 1)",5.5,6.32075,0.522808105872622
+"ERA tiers (A* 4, A 3, B 2, C 1)",6.0,6.71025,0.5550248138957816
+"ERA tiers (A* 4, A 3, B 2, C 1)",6.5,7.1335,0.5900330851943755
+"ERA tiers (A* 4, A 3, B 2, C 1)",7.0,7.53075,0.6228908188585608
+"ERA tiers (A* 4, A 3, B 2, C 1)",7.5,7.933,0.65616211745244
+"ERA tiers (A* 4, A 3, B 2, C 1)",8.0,8.3805,0.6931761786600497
+"ERA tiers (A* 4, A 3, B 2, C 1)",8.5,8.82075,0.729590570719603
+"ERA tiers (A* 4, A 3, B 2, C 1)",9.0,9.27425,0.7671009098428454
+"ERA tiers (A* 4, A 3, B 2, C 1)",9.5,9.752,0.8066170388751035
+"ERA tiers (A* 4, A 3, B 2, C 1)",10.0,10.19125,0.842948717948718
+"ERA tiers (A* 4, A 3, B 2, C 1)",10.5,10.664,0.882051282051282
+"ERA tiers (A* 4, A 3, B 2, C 1)",11.0,11.1325,0.9208023159636063
+"ERA tiers (A* 4, A 3, B 2, C 1)",11.5,11.6035,0.9597601323407775
+"ERA tiers (A* 4, A 3, B 2, C 1)",12.0,12.09,1.0
+"REF weights, uncapped (4* 4, 3* 1)",1.0,2.833,0.7778159104948864
+"REF weights, uncapped (4* 4, 3* 1)",1.5,3.21325,0.8822156633948794
+"REF weights, uncapped (4* 4, 3* 1)",2.0,3.58,0.9829089161919143
+"REF weights, uncapped (4* 4, 3* 1)",2.5,3.64225,1.0
+"REF weights, uncapped (4* 4, 3* 1)",3.0,3.55425,0.9758391104399753
+"REF weights, uncapped (4* 4, 3* 1)",3.5,3.33975,0.916946942137415
+"REF weights, uncapped (4* 4, 3* 1)",4.0,3.16725,0.869586107488503
+"REF weights, uncapped (4* 4, 3* 1)",4.5,2.9795,0.8180383005010639
+"REF weights, uncapped (4* 4, 3* 1)",5.0,2.78125,0.7636076601002127
+"REF weights, uncapped (4* 4, 3* 1)",5.5,2.48275,0.6816528244903561
+"REF weights, uncapped (4* 4, 3* 1)",6.0,2.33725,0.6417049900473608
+"REF weights, uncapped (4* 4, 3* 1)",6.5,2.0605,0.565721737936715
+"REF weights, uncapped (4* 4, 3* 1)",7.0,1.90025,0.5217242089367835
+"REF weights, uncapped (4* 4, 3* 1)",7.5,1.79125,0.4917976525499348
+"REF weights, uncapped (4* 4, 3* 1)",8.0,1.5165,0.41636351156565304
+"REF weights, uncapped (4* 4, 3* 1)",8.5,1.33125,0.36550209348616924
+"REF weights, uncapped (4* 4, 3* 1)",9.0,1.1775,0.3232891756469215
+"REF weights, uncapped (4* 4, 3* 1)",9.5,1.053,0.2891070080307502
+"REF weights, uncapped (4* 4, 3* 1)",10.0,0.90825,0.2493650902601414
+"REF weights, uncapped (4* 4, 3* 1)",10.5,0.80725,0.2216349783787494
+"REF weights, uncapped (4* 4, 3* 1)",11.0,0.71125,0.1952776443132679
+"REF weights, uncapped (4* 4, 3* 1)",11.5,0.5655,0.15526117097947698
+"REF weights, uncapped (4* 4, 3* 1)",12.0,0.4775,0.13110028141945224
+Cash per paper (steep tiers),1.0,7.7975,1.0
+Cash per paper (steep tiers),1.5,5.940125,0.7617986534145559
+Cash per paper (steep tiers),2.0,5.45,0.698941968579673
+Cash per paper (steep tiers),2.5,4.99375,0.6404296248797692
+Cash per paper (steep tiers),3.0,4.467875,0.5729881372234691
+Cash per paper (steep tiers),3.5,4.009875,0.5142513626162232
+Cash per paper (steep tiers),4.0,3.700125,0.474527092016672
+Cash per paper (steep tiers),4.5,3.834375,0.49174414876563
+Cash per paper (steep tiers),5.0,3.720625,0.4771561397883937
+Cash per paper (steep tiers),5.5,3.758625,0.48202949663353634
+Cash per paper (steep tiers),6.0,3.8725,0.4966335363898685
+Cash per paper (steep tiers),6.5,4.0565,0.5202308432189804
+Cash per paper (steep tiers),7.0,4.137,0.5305546649567168
+Cash per paper (steep tiers),7.5,4.20925,0.5398204552741263
+Cash per paper (steep tiers),8.0,4.401375,0.5644597627444693
+Cash per paper (steep tiers),8.5,4.62475,0.5931067649887783
+Cash per paper (steep tiers),9.0,4.751875,0.6094100673292722
+Cash per paper (steep tiers),9.5,4.950875,0.6349310676498877
+Cash per paper (steep tiers),10.0,5.160625,0.6618307149727476
+Cash per paper (steep tiers),10.5,5.3825,0.6902853478679064
+Cash per paper (steep tiers),11.0,5.628125,0.7217858287912792
+Cash per paper (steep tiers),11.5,5.853875,0.7507374158384098
+Cash per paper (steep tiers),12.0,6.068375,0.7782462327669124
+Sum of quality (e.g. total citations),1.0,2.990984612325314,0.6979918551545465
+Sum of quality (e.g. total citations),1.5,3.337808099693869,0.778928403059868
+Sum of quality (e.g. total citations),2.0,3.6440104136320843,0.8503853808984099
+Sum of quality (e.g. total citations),2.5,3.8435599274016288,0.8969533019559867
+Sum of quality (e.g. total citations),3.0,4.002600209590308,0.9340677762838488
+Sum of quality (e.g. total citations),3.5,4.082954068345058,0.9528195741733907
+Sum of quality (e.g. total citations),4.0,4.194765686115189,0.9789125196849127
+Sum of quality (e.g. total citations),4.5,4.222899919383961,0.9854780719086514
+Sum of quality (e.g. total citations),5.0,4.253613192087121,0.9926454823004018
+Sum of quality (e.g. total citations),5.5,4.2661983143334785,0.9955824124296587
+Sum of quality (e.g. total citations),6.0,4.268059226707366,0.9960166847006617
+Sum of quality (e.g. total citations),6.5,4.263213771067026,0.9948859237607582
+Sum of quality (e.g. total citations),7.0,4.285128243599723,1.0
+Sum of quality (e.g. total citations),7.5,4.230114014130624,0.9871615908925787
+Sum of quality (e.g. total citations),8.0,4.191729158881355,0.9782038997647575
+Sum of quality (e.g. total citations),8.5,4.101892289539197,0.9572390967915121
+Sum of quality (e.g. total citations),9.0,4.093100695002027,0.9551874441833781
+Sum of quality (e.g. total citations),9.5,4.012609975207148,0.9364037076837529
+Sum of quality (e.g. total citations),10.0,3.94487941535338,0.9205977490278058
+Sum of quality (e.g. total citations),10.5,3.8560167498517104,0.8998602913719247
+Sum of quality (e.g. total citations),11.0,3.7877330940352114,0.8839252593414393
+Sum of quality (e.g. total citations),11.5,3.660960308391374,0.8543408972320472
+Sum of quality (e.g. total citations),12.0,3.566156065607046,0.8322168819412732
+"Best X, any paper (cap without quality)",1.0,1.0,0.5
+"Best X, any paper (cap without quality)",1.5,1.5005,0.75025
+"Best X, any paper (cap without quality)",2.0,2.0,1.0
+"Best X, any paper (cap without quality)",2.5,2.0,1.0
+"Best X, any paper (cap without quality)",3.0,2.0,1.0
+"Best X, any paper (cap without quality)",3.5,2.0,1.0
+"Best X, any paper (cap without quality)",4.0,2.0,1.0
+"Best X, any paper (cap without quality)",4.5,2.0,1.0
+"Best X, any paper (cap without quality)",5.0,2.0,1.0
+"Best X, any paper (cap without quality)",5.5,2.0,1.0
+"Best X, any paper (cap without quality)",6.0,2.0,1.0
+"Best X, any paper (cap without quality)",6.5,2.0,1.0
+"Best X, any paper (cap without quality)",7.0,2.0,1.0
+"Best X, any paper (cap without quality)",7.5,2.0,1.0
+"Best X, any paper (cap without quality)",8.0,2.0,1.0
+"Best X, any paper (cap without quality)",8.5,2.0,1.0
+"Best X, any paper (cap without quality)",9.0,2.0,1.0
+"Best X, any paper (cap without quality)",9.5,2.0,1.0
+"Best X, any paper (cap without quality)",10.0,2.0,1.0
+"Best X, any paper (cap without quality)",10.5,2.0,1.0
+"Best X, any paper (cap without quality)",11.0,2.0,1.0
+"Best X, any paper (cap without quality)",11.5,2.0,1.0
+"Best X, any paper (cap without quality)",12.0,2.0,1.0
+"REF-style, best X (4* 4, 3* 1)",1.0,2.809,0.8045252756694831
+"REF-style, best X (4* 4, 3* 1)",1.5,3.17475,0.9092796792209652
+"REF-style, best X (4* 4, 3* 1)",2.0,3.4915,1.0
+"REF-style, best X (4* 4, 3* 1)",2.5,3.4195,0.9793784906200774
+"REF-style, best X (4* 4, 3* 1)",3.0,3.17975,0.9107117284834598
+"REF-style, best X (4* 4, 3* 1)",3.5,2.9695,0.8504940569955607
+"REF-style, best X (4* 4, 3* 1)",4.0,2.75425,0.7888443362451668
+"REF-style, best X (4* 4, 3* 1)",4.5,2.54525,0.7289846770728913
+"REF-style, best X (4* 4, 3* 1)",5.0,2.375,0.6802233996849492
+"REF-style, best X (4* 4, 3* 1)",5.5,2.1565,0.6176428469139338
+"REF-style, best X (4* 4, 3* 1)",6.0,1.94825,0.5579979951310325
+"REF-style, best X (4* 4, 3* 1)",6.5,1.84225,0.5276385507661464
+"REF-style, best X (4* 4, 3* 1)",7.0,1.66825,0.47780323643133327
+"REF-style, best X (4* 4, 3* 1)",7.5,1.488,0.42617786051840184
+"REF-style, best X (4* 4, 3* 1)",8.0,1.35075,0.3868681082629242
+"REF-style, best X (4* 4, 3* 1)",8.5,1.2545,0.35930115995990264
+"REF-style, best X (4* 4, 3* 1)",9.0,1.126,0.3224974939137906
+"REF-style, best X (4* 4, 3* 1)",9.5,1.00025,0.28648145496205074
+"REF-style, best X (4* 4, 3* 1)",10.0,0.8555,0.24502362881283118
+"REF-style, best X (4* 4, 3* 1)",10.5,0.752,0.21538020907919234
+"REF-style, best X (4* 4, 3* 1)",11.0,0.664,0.19017614205928685
+"REF-style, best X (4* 4, 3* 1)",11.5,0.5605,0.160532722325648
+"REF-style, best X (4* 4, 3* 1)",12.0,0.48075,0.13769153658885866
+"Best X, tiers (ERA points)",1.0,2.4465,0.6776069796427088
+"Best X, tiers (ERA points)",1.5,3.03775,0.8413654618473896
+"Best X, tiers (ERA points)",2.0,3.6105,1.0
+"Best X, tiers (ERA points)",2.5,3.48325,0.9647555740202188
+"Best X, tiers (ERA points)",3.0,3.403,0.9425287356321839
+"Best X, tiers (ERA points)",3.5,3.24075,0.8975903614457831
+"Best X, tiers (ERA points)",4.0,3.1485,0.8720398836726214
+"Best X, tiers (ERA points)",4.5,3.00525,0.8323639385126714
+"Best X, tiers (ERA points)",5.0,2.8745,0.7961501177122282
+"Best X, tiers (ERA points)",5.5,2.7905,0.7728846420163413
+"Best X, tiers (ERA points)",6.0,2.7105,0.7507270461154965
+"Best X, tiers (ERA points)",6.5,2.619,0.7253842958039053
+"Best X, tiers (ERA points)",7.0,2.51425,0.6963716936712366
+"Best X, tiers (ERA points)",7.5,2.44925,0.6783686470018003
+"Best X, tiers (ERA points)",8.0,2.3845,0.6604348428195541
+"Best X, tiers (ERA points)",8.5,2.3215,0.6429857360476388
+"Best X, tiers (ERA points)",9.0,2.28625,0.633222545353829
+"Best X, tiers (ERA points)",9.5,2.24825,0.6226976873009279
+"Best X, tiers (ERA points)",10.0,2.20025,0.609403129760421
+"Best X, tiers (ERA points)",10.5,2.163,0.5990859991690901
+"Best X, tiers (ERA points)",11.0,2.136,0.5916078105525551
+"Best X, tiers (ERA points)",11.5,2.10025,0.5817061348843651
+"Best X, tiers (ERA points)",12.0,2.08825,0.5783824954992383
+Top-X (best X by quality),1.0,3.037033938917974,0.8372091100150985
+Top-X (best X by quality),1.5,3.292349788741759,0.9075911866407798
+Top-X (best X by quality),2.0,3.6275691491976283,1.0
+Top-X (best X by quality),2.5,3.4905133270429918,0.9622182744097514
+Top-X (best X by quality),3.0,3.3197425589133718,0.9151424610741483
+Top-X (best X by quality),3.5,3.103975385893556,0.8556626374937926
+Top-X (best X by quality),4.0,2.9154124086555293,0.8036821046679099
+Top-X (best X by quality),4.5,2.754890523165933,0.7594315669420882
+Top-X (best X by quality),5.0,2.632465937037967,0.7256831858381624
+Top-X (best X by quality),5.5,2.4845881258527998,0.6849181982933003
+Top-X (best X by quality),6.0,2.424864147454671,0.6684542865271141
+Top-X (best X by quality),6.5,2.2634065893172237,0.6239458150144044
+Top-X (best X by quality),7.0,2.1414893424206403,0.5903372904398831
+Top-X (best X by quality),7.5,2.062569196757939,0.568581634677909
+Top-X (best X by quality),8.0,1.9611609982327531,0.540626771695458
+Top-X (best X by quality),8.5,1.8673419806612883,0.5147639931479515
+Top-X (best X by quality),9.0,1.798760599444625,0.4958583904162069
+Top-X (best X by quality),9.5,1.6861308582773606,0.4648101218553783
+Top-X (best X by quality),10.0,1.6044974478695806,0.44230650936715427
+Top-X (best X by quality),10.5,1.5237727854113006,0.420053408423197
+Top-X (best X by quality),11.0,1.4370516415730121,0.39614727727267984
+Top-X (best X by quality),11.5,1.3756898671118074,0.3792318796779084
+Top-X (best X by quality),12.0,1.3086913273613385,0.360762613622625
+Mean quality of all papers,1.0,2.9886770050920344,1.0
+Mean quality of all papers,1.5,2.371888179404802,0.7936247963107546
+Mean quality of all papers,2.0,1.8246933890208274,0.6105354931001108
+Mean quality of all papers,2.5,1.6011352137648267,0.5357337748565174
+Mean quality of all papers,3.0,1.3247124426576489,0.44324376317702996
+Mean quality of all papers,3.5,1.200667542823768,0.4017388097737227
+Mean quality of all papers,4.0,1.0545114963031426,0.35283555048153137
+Mean quality of all papers,4.5,0.9485659337917386,0.3173865667569949
+Mean quality of all papers,5.0,0.8529567105854902,0.28539608299332564
+Mean quality of all papers,5.5,0.7819491961747437,0.26163723776188524
+Mean quality of all papers,6.0,0.7120276945418127,0.238241768290343
+Mean quality of all papers,6.5,0.6588930726155638,0.2204631251530219
+Mean quality of all papers,7.0,0.6105306992778254,0.20428125830848173
+Mean quality of all papers,7.5,0.5679220521996474,0.1900245664660436
+Mean quality of all papers,8.0,0.5251488102834124,0.17571280181454094
+Mean quality of all papers,8.5,0.4869253580212112,0.1629233795393747
+Mean quality of all papers,9.0,0.45155998486543236,0.15109025970222797
+Mean quality of all papers,9.5,0.4252107288644862,0.1422738984975702
+Mean quality of all papers,10.0,0.3965601433340432,0.13268752115347152
+Mean quality of all papers,10.5,0.3680567909046414,0.12315040744702599
+Mean quality of all papers,11.0,0.3410030420109491,0.1140983255902048
+Mean quality of all papers,11.5,0.32080801771685175,0.10734114699255454
+Mean quality of all papers,12.0,0.29655467951440656,0.09922607194057571

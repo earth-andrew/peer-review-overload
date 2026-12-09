@@ -1,0 +1,25 @@
+check,parameter,value,share_failing
+Counting ends over capacity,value_of_time,5.0,0.1
+"Counting still rising, or at the ceiling on papers a year",copy_noise,0.01,0.4
+"Counting still rising, or at the ceiling on papers a year",copy_noise,0.2,0.2
+"Counting still rising, or at the ceiling on papers a year",value_of_time,2.0,0.1
+"Counting still rising, or at the ceiling on papers a year",value_of_time,5.0,0.6
+Top-X stops growth in papers per researcher after adoption,X,4,0.9
+Top-X stops growth in papers per researcher after adoption,alpha,0.0,1.0
+Top-X stops growth in papers per researcher after adoption,alpha,0.2,1.0
+Top-X stops growth in papers per researcher after adoption,idea_sd,0.0,0.2
+Top-X stops growth in papers per researcher after adoption,judge_sd,0.9,0.7
+Top-X stops growth in papers per researcher after adoption,luck_sd,1.0,0.2
+Top-X stops growth in papers per researcher after adoption,overhead,0.025,0.1
+Top-X stops growth in papers per researcher after adoption,start,25,0.1
+Top-X below capacity,X,3,0.1
+Top-X below capacity,X,4,0.5
+Top-X below capacity,alpha,0.0,1.0
+Top-X below capacity,alpha,0.2,0.6
+Top-X below capacity,idea_sd,0.0,0.1
+Top-X below capacity,judge_sd,0.9,0.3
+Top-X below capacity,luck_sd,1.0,0.2
+Top-X below capacity,n,250,0.1
+Top-X below capacity,reviews_per_paper,3,1.0
+Top-X below capacity,start,100,0.8
+Top-X below capacity,willing,4.0,1.0

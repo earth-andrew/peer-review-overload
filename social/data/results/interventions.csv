@@ -1,0 +1,16 @@
+intervention,lever,model_status,posts,authors,first_month
+submission_fees,submission_cost,built,1397,985,2023-07
+publisher_reform,new: publishers as agents,new,1077,526,2023-07
+open_review,new: reviewer reputation,new,665,482,2023-07
+pay_reviewers,"paying_journals, price, price_rule",built,545,460,2023-07
+submission_caps,new: cap on submissions per researcher per year,easy,411,379,2023-07
+publish_review_curate,new: no accept/reject gate,new,600,378,2023-07
+evaluate_best_work,"topx_share, funding_topx_share, retention_topx_share",built,420,238,2023-08
+ai_review_assist,"rush_noise, time_per_review",easy,185,166,2023-09
+faster_deadlines,deadline_weeks,built,107,100,2023-08
+review_credit,reviews_willing rising with credit,easy,73,67,2023-09
+portable_review,new: reviews reused down the cascade,easy,146,57,2023-08
+expand_reviewer_pool,"reviews_willing, population",easy,54,46,2023-09
+reciprocity_rule,new: reviews owed per submission,easy,25,23,2023-09
+desk_rejection,desk_factor,built,18,15,2023-11
+funding_lottery,new: lottery evaluation rule,new,16,15,2023-10
