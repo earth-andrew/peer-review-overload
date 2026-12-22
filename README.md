@@ -1,4 +1,4 @@
-# The point source of peer-review overload: research evaluation, not reviewer supply
+# Peer-review overload is a point-source problem: stop counting weak papers
 
 Code and aggregate data for the paper by Andrew Reid Bell (Cornell University).
 
