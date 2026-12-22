@@ -110,6 +110,8 @@ class World:
     Extensions (extensions/) subclass this and override exactly one step, so that every
     extension is the main model plus one stated change."""
 
+    alt_rule = TOPX   # the rule that evaluators not counting papers use (topx_share of them)
+
     def __init__(self, p, base_rule, levers=Levers(), start=50, seed=0):
         self.p, self.rule, self.levers, self.start_year = p, base_rule, levers, start
         self.rng = np.random.default_rng(seed)
@@ -145,7 +147,7 @@ class World:
         n_papers, t, free, author, q, seen = core.write_and_judge(
             self.k, self.care, self.skill, self.pp, self.rng, self.judge_sd())
         if self.weak_cut is None:
-            self.cuts, self.cuts_topx = core.cutoffs(seen, self.rule), core.cutoffs(seen, TOPX)
+            self.cuts, self.cuts_topx = core.cutoffs(seen, self.rule), core.cutoffs(seen, self.alt_rule)
             self.weak_cut = np.quantile(seen, 1 - STRONG_SHARE)
         return {"n_papers": n_papers, "t": t, "free": free, "author": author, "q": q, "seen": seen}
 
@@ -165,7 +167,7 @@ class World:
         return core.scores(papers["author"], papers["seen"], self.p.n, self.rule, self.cuts, earns)
 
     def topx_scores(self, papers, published_seen):
-        return core.scores(papers["author"], published_seen, self.p.n, TOPX, self.cuts_topx)
+        return core.scores(papers["author"], published_seen, self.p.n, self.alt_rule, self.cuts_topx)
 
     def score(self, papers, earns, published_seen):
         """Each researcher's standing: their rank under counting, blended with their rank under top-X
