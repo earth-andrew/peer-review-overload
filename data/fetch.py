@@ -3,8 +3,9 @@
     python data/fetch.py
 
 Writes, in data/:
-  openalex_articles.csv     journal articles per year by country of an author's institution
-                            (Australia, New Zealand, Canada, United Kingdom) and in total
+  openalex_articles.csv     journal articles per year by country of an author's institution, for
+                            the reform cases (Australia, Norway, Denmark, Czech Republic, Spain,
+                            United Kingdom, China) and comparison countries, and in total
   oecd_researchers.csv      researchers in full-time equivalents, higher-education sector and
                             all sectors, from the OECD Main Science and Technology Indicators,
                             with the OECD's series-break flags
@@ -16,11 +17,14 @@ import pandas as pd
 import requests
 
 HERE = Path(__file__).parent
-YEARS = "1980-2020"
-COUNTRIES = {"AU": "AUS", "NZ": "NZL", "CA": "CAN", "GB": "GBR"}
+YEARS = "1980-2024"
+COUNTRIES = {"AU": "AUS", "NZ": "NZL", "CA": "CAN", "GB": "GBR", "NO": "NOR", "DK": "DNK",
+             "SE": "SWE", "FI": "FIN", "NL": "NLD", "CZ": "CZE", "SK": "SVK", "HU": "HUN",
+             "ES": "ESP", "PT": "PRT", "IT": "ITA", "CN": "CHN", "KR": "KOR", "JP": "JPN",
+             "IN": "IND", "US": "USA"}
 OPENALEX = "https://api.openalex.org/works"
 MSTI = ("https://sdmx.oecd.org/public/rest/data/OECD.STI.STP,DSD_MSTI@DF_MSTI,1.3/"
-        "{areas}.A.H_RS+T_RS.FTE..?startPeriod=1980&endPeriod=2020&format=csvfilewithlabels")
+        "{areas}.A.H_RS+T_RS.FTE..?startPeriod=1980&endPeriod=2023&format=csvfilewithlabels")
 
 
 def articles(country=None):
