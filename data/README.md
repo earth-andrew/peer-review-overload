@@ -1,10 +1,12 @@
-# Publication counts for the policy-switch cases
+# Public series for the policy-switch cases
 
-`openalex_articles_<country>.csv`: journal articles per publication year with at least one
-author affiliated to an institution in that country, from OpenAlex
-(`/works?filter=institutions.country_code:<CC>,publication_year:1980-2020,type:article&group_by=publication_year`),
-retrieved 22 December 2026.
+Run `python data/fetch.py` to download them again (needs `requests`).
 
-These first copies were transcribed from the API response through a web fetch, not downloaded
-by a script. Before publication they should be replaced by a scripted pull and checked.
-New Zealand and the world total are still to be retrieved.
+- `openalex_articles.csv`: journal articles per publication year with at least one author at an
+  institution in Australia, New Zealand, Canada or the United Kingdom, and in total (OpenAlex).
+- `oecd_researchers.csv`: researchers in full-time equivalents, higher-education sector (H_RS) and
+  all sectors (T_RS), OECD Main Science and Technology Indicators. `status` B marks a break in the
+  series (New Zealand 1992 and 2001; United Kingdom 1994 and 2005), so those series are not
+  compared across a break.
+
+Retrieved 22 December 2026.
